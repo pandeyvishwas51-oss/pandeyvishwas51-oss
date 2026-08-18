@@ -1,73 +1,76 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=28&pause=900&color=22D3EE&center=true&vCenter=true&width=820&height=64&lines=Vishwas+Pandey;AI+engineer+who+ships+full-stack+products;LLM+systems+%C2%B7+agents+%C2%B7+web+data+%C2%B7+AI-text;from+idea+to+deployed+and+billed" alt="Vishwas Pandey" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=27&pause=900&color=38BDF8&center=true&vCenter=true&width=860&height=64&lines=Vishwas+Pandey;AI+engineer+%C2%B7+backend+systems+%26+data+at+scale;scrapers+%C2%B7+anti-bot+%C2%B7+agents+%C2%B7+RAG;built+to+run+in+production%2C+on+my+own+infra" alt="Vishwas Pandey" />
 
 <p>
-<a href="https://www.linkedin.com/in/vishwas-v-pandey-172253371/"><img src="https://img.shields.io/badge/LinkedIn-connect-22D3EE?style=for-the-badge&logo=linkedin&logoColor=22D3EE&labelColor=0D1117" alt="LinkedIn" /></a>
-<a href="https://github.com/pandeyvishwas51-oss?tab=repositories"><img src="https://img.shields.io/badge/open__source-15%2B_repos-22D3EE?style=for-the-badge&labelColor=0D1117&logo=github&logoColor=22D3EE" alt="repos" /></a>
-<a href="https://pypi.org/project/unsynth/"><img src="https://img.shields.io/badge/PyPI-unsynth-22D3EE?style=for-the-badge&logo=pypi&logoColor=22D3EE&labelColor=0D1117" alt="pypi" /></a>
-<img src="https://komarev.com/ghpvc/?username=pandeyvishwas51-oss&style=for-the-badge&color=22D3EE&labelColor=0D1117&label=profile+views" alt="views" />
+<a href="https://www.linkedin.com/in/vishwas-v-pandey-172253371/"><img src="https://img.shields.io/badge/LinkedIn-connect-38BDF8?style=for-the-badge&logo=linkedin&logoColor=38BDF8&labelColor=0B1120" alt="LinkedIn" /></a>
+<a href="https://github.com/pandeyvishwas51-oss?tab=repositories"><img src="https://img.shields.io/badge/open__source-15%2B_repos-38BDF8?style=for-the-badge&labelColor=0B1120&logo=github&logoColor=38BDF8" alt="repos" /></a>
+<a href="https://pypi.org/project/unsynth/"><img src="https://img.shields.io/badge/PyPI-shipped-38BDF8?style=for-the-badge&logo=pypi&logoColor=38BDF8&labelColor=0B1120" alt="pypi" /></a>
+<img src="https://komarev.com/ghpvc/?username=pandeyvishwas51-oss&style=for-the-badge&color=38BDF8&labelColor=0B1120&label=profile+views" alt="views" />
 </p>
 
 </div>
 
 ---
 
-I build tools for LLM systems, web data, and the messy parts in between, then I
-ship them. Not demos that die in a notebook. Packages on PyPI, apps deployed to
-Vercel and Hugging Face, a monorepo with real billing, a scraping platform with
-its own extension and dashboard. If a problem needs a small sharp tool or a full
-product, I like building either one end to end.
+I build backend systems and data infrastructure for AI. Large-scale scrapers and
+anti-bot research, agent systems that do real work, and retrieval that holds up
+in production. I run my own infrastructure on AWS with Docker and Kubernetes, and
+I take projects from design to running under load, not just to a demo.
 
-Most of my work sits in three areas: retrieval and agents that hold up outside a
-demo, scraping and anti-bot research, and detecting or handling AI-generated
-text. I work across Python and TypeScript and I take things all the way to
-running in production.
+The through line across my work is hard problems on the data and systems side:
+beating commercial bot defenses, keeping retrieval correct when the data moves,
+orchestrating agents, and shipping services that stay up.
 
 ```text
-  ship ──►  research a real gap  ─►  build it end to end  ─►  deploy + document  ─►  open source it
+  build ──►  scrape & extract at scale   Playwright, TLS/JA3, drift detection
+             backend & data systems      FastAPI, WebSocket, Postgres, Redis, queues
+             agents & retrieval           multi-agent loops, RAG that stays current
+             own the infra                AWS, Docker, Kubernetes, Caddy, Linux
 ```
 
-### Stack I actually ship with
+### Stack
 
 <p>
-<img src="https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=22D3EE" alt="Python" />
-<img src="https://img.shields.io/badge/TypeScript-0D1117?style=for-the-badge&logo=typescript&logoColor=22D3EE" alt="TypeScript" />
-<img src="https://img.shields.io/badge/FastAPI-0D1117?style=for-the-badge&logo=fastapi&logoColor=22D3EE" alt="FastAPI" />
-<img src="https://img.shields.io/badge/Next.js-0D1117?style=for-the-badge&logo=nextdotjs&logoColor=22D3EE" alt="Next.js" />
+<img src="https://img.shields.io/badge/Python-0B1120?style=for-the-badge&logo=python&logoColor=38BDF8" alt="Python" />
+<img src="https://img.shields.io/badge/TypeScript-0B1120?style=for-the-badge&logo=typescript&logoColor=38BDF8" alt="TypeScript" />
+<img src="https://img.shields.io/badge/FastAPI-0B1120?style=for-the-badge&logo=fastapi&logoColor=38BDF8" alt="FastAPI" />
+<img src="https://img.shields.io/badge/Node.js-0B1120?style=for-the-badge&logo=nodedotjs&logoColor=38BDF8" alt="Node.js" />
+<img src="https://img.shields.io/badge/Playwright-0B1120?style=for-the-badge&logo=playwright&logoColor=38BDF8" alt="Playwright" />
 <br/>
-<img src="https://img.shields.io/badge/Postgres-0D1117?style=for-the-badge&logo=postgresql&logoColor=22D3EE" alt="Postgres" />
-<img src="https://img.shields.io/badge/Supabase-0D1117?style=for-the-badge&logo=supabase&logoColor=22D3EE" alt="Supabase" />
-<img src="https://img.shields.io/badge/Redis-0D1117?style=for-the-badge&logo=redis&logoColor=22D3EE" alt="Redis" />
-<img src="https://img.shields.io/badge/Weaviate-0D1117?style=for-the-badge&logo=weaviate&logoColor=22D3EE" alt="Weaviate" />
+<img src="https://img.shields.io/badge/PostgreSQL-0B1120?style=for-the-badge&logo=postgresql&logoColor=38BDF8" alt="PostgreSQL" />
+<img src="https://img.shields.io/badge/Redis-0B1120?style=for-the-badge&logo=redis&logoColor=38BDF8" alt="Redis" />
+<img src="https://img.shields.io/badge/MinIO-0B1120?style=for-the-badge&logo=minio&logoColor=38BDF8" alt="MinIO" />
+<img src="https://img.shields.io/badge/Weaviate-0B1120?style=for-the-badge&logo=weaviate&logoColor=38BDF8" alt="Weaviate" />
 <br/>
-<img src="https://img.shields.io/badge/Playwright-0D1117?style=for-the-badge&logo=playwright&logoColor=22D3EE" alt="Playwright" />
-<img src="https://img.shields.io/badge/Docker-0D1117?style=for-the-badge&logo=docker&logoColor=22D3EE" alt="Docker" />
-<img src="https://img.shields.io/badge/Vercel-0D1117?style=for-the-badge&logo=vercel&logoColor=22D3EE" alt="Vercel" />
-<img src="https://img.shields.io/badge/Hugging_Face-0D1117?style=for-the-badge&logo=huggingface&logoColor=22D3EE" alt="Hugging Face" />
-<img src="https://img.shields.io/badge/Stripe-0D1117?style=for-the-badge&logo=stripe&logoColor=22D3EE" alt="Stripe" />
+<img src="https://img.shields.io/badge/AWS-0B1120?style=for-the-badge&logo=amazonwebservices&logoColor=38BDF8" alt="AWS" />
+<img src="https://img.shields.io/badge/Docker-0B1120?style=for-the-badge&logo=docker&logoColor=38BDF8" alt="Docker" />
+<img src="https://img.shields.io/badge/Kubernetes-0B1120?style=for-the-badge&logo=kubernetes&logoColor=38BDF8" alt="Kubernetes" />
+<img src="https://img.shields.io/badge/Linux-0B1120?style=for-the-badge&logo=linux&logoColor=38BDF8" alt="Linux" />
+<img src="https://img.shields.io/badge/Anthropic-0B1120?style=for-the-badge&logo=anthropic&logoColor=38BDF8" alt="Anthropic" />
 </p>
 
-### Featured work
+### Selected work
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-**[unsynth](https://github.com/pandeyvishwas51-oss/unsynth)** · on PyPI
+**[sentinelscrape](https://github.com/pandeyvishwas51-oss/sentinelscrape)**
 
-Local-first toolkit for detecting AI-generated text and studying statistical
-watermarks (SynthID, Kirchenbauer). Honest by design: it reports what it finds,
-it does not promise magic. `pip install unsynth`.
+A control plane for anti-bot research. It probes which browser fingerprints
+still beat Cloudflare, DataDome, and Akamai, detects drift with ML, and pushes
+proven fixes to scrapers over REST and WebSocket. FastAPI, Playwright, Docker,
+Kubernetes.
 
 </td>
 <td width="50%" valign="top">
 
-**[sentinelscrape](https://github.com/pandeyvishwas51-oss/sentinelscrape)**
+**[arrowcrawl](https://github.com/pandeyvishwas51-oss/arrowcrawl.dev)**
 
-A control plane for anti-bot research: probe which browser fingerprints still
-beat Cloudflare, DataDome, and Akamai, detect drift with ML, then ship proven
-fixes to scrapers over REST and WebSocket. FastAPI, Playwright, Docker.
+A full web data-extraction platform: scraping API, browser extension, and
+dashboard. Self-hosted on Docker with Postgres, Redis, MinIO, and SearxNG.
+Large Python and TypeScript codebase built to run on my own servers.
 
 </td>
 </tr>
@@ -76,37 +79,40 @@ fixes to scrapers over REST and WebSocket. FastAPI, Playwright, Docker.
 
 **[freshness-aware-rag](https://github.com/pandeyvishwas51-oss/freshness-aware-rag)**
 
-Re-rank RAG retrieval by time decay and source authority, not cosine
-similarity alone, so recent trusted sources beat stale but similar ones. A
-real scoring model, with Weaviate.
-
-</td>
-<td width="50%" valign="top">
-
-**[vahi](https://github.com/pandeyvishwas51-oss/vahi)** · live demo
-
-Invoice OCR and fuzzy lookup for finance teams. PDF to Excel with custom
-schemas, plus bank-statement reconciliation. FastAPI backend on Hugging Face,
-Next.js front on Vercel, free per document.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**[save47](https://github.com/pandeyvishwas51-oss/save47)**
-
-A full product as a monorepo: web app, Fastify API, npm CLI, an Android TWA,
-an admin dashboard, and Stripe-billed tiers. A privacy-first media downloader
-across 1,000+ sites.
+Re-rank RAG retrieval by time decay and source authority, so recent trusted
+sources beat stale but similar ones. A real scoring model that sits after your
+vector store.
 
 </td>
 <td width="50%" valign="top">
 
 **[ArrowCode](https://github.com/pandeyvishwas51-oss/ArrowCode)**
 
-Autonomous multi-model engineering orchestrator in a terminal UI. Five agents
-research, design, adversarially review, implement, and hotfix in a loop.
+An autonomous multi-agent engineering orchestrator. Five agents research,
+design, adversarially review, implement, and hotfix in a continuous loop.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**[arrowlabs](https://github.com/pandeyvishwas51-oss/arrowlabs.ai)**
+
+A commerce AI platform built on a pluggable pipeline: every stage is a module
+wired by a registry, so adding a marketplace or a generator is one registration.
+Ingests products, builds brand and keyword intelligence, generates and validates
+listings.
+
+</td>
+<td width="50%" valign="top">
+
+**Scraper toolkit**
+
+[crawlsync](https://github.com/pandeyvishwas51-oss/crawlsync) semantic diffs
+between crawls, [scrapeguard](https://github.com/pandeyvishwas51-oss/scrapeguard)
+scraper health monitoring, and
+[schemaweaver](https://github.com/pandeyvishwas51-oss/schemaweaver) schema
+inference from raw extractions.
 
 </td>
 </tr>
@@ -114,29 +120,20 @@ research, design, adversarially review, implement, and hotfix in a loop.
 
 <div align="center">
 
-More: **[arrowcrawl.dev](https://github.com/pandeyvishwas51-oss/arrowcrawl.dev)** scraping platform · **[arrowlabs.ai](https://github.com/pandeyvishwas51-oss/arrowlabs.ai)** listing-optimization SaaS · **[threearrow.ai](https://github.com/pandeyvishwas51-oss/threearrow.ai)** AI career platform · **[open-humanizer](https://github.com/pandeyvishwas51-oss/open-humanizer)** · **[crawlsync](https://github.com/pandeyvishwas51-oss/crawlsync)** · **[scrapeguard](https://github.com/pandeyvishwas51-oss/scrapeguard)** · **[schemaweaver](https://github.com/pandeyvishwas51-oss/schemaweaver)** · **[health47.ai](https://github.com/pandeyvishwas51-oss/health47.ai)**
+Also: **[unsynth](https://github.com/pandeyvishwas51-oss/unsynth)** AI-text detection on PyPI · **[vahi](https://github.com/pandeyvishwas51-oss/vahi)** invoice OCR for finance teams · **[threearrow](https://github.com/pandeyvishwas51-oss/threearrow.ai)** AI career platform · **[save47](https://github.com/pandeyvishwas51-oss/save47)** media downloader
 
 </div>
 
-### By the numbers
+### Activity
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=pandeyvishwas51-oss&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&bg_color=0D1117&title_color=22D3EE&icon_color=22D3EE&text_color=C9D1D9" alt="stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pandeyvishwas51-oss&layout=compact&hide_border=true&langs_count=8&bg_color=0D1117&title_color=22D3EE&text_color=C9D1D9" alt="top languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=pandeyvishwas51-oss&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&bg_color=0B1120&title_color=38BDF8&icon_color=38BDF8&text_color=CBD5E1" alt="stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pandeyvishwas51-oss&layout=compact&hide_border=true&langs_count=8&bg_color=0B1120&title_color=38BDF8&text_color=CBD5E1" alt="top languages" />
 
 </div>
-
-### What I am on right now
-
-- Making retrieval trustworthy when the data keeps changing, not just when the
-  vectors line up.
-- An auditor for AI provenance marks: check text for hidden watermarks, the
-  honest counterpart to the removers going around.
-- Anti-bot and fingerprinting research, so scrapers and defenders both get
-  smarter.
 
 ### Reach me
 
 [LinkedIn](https://www.linkedin.com/in/vishwas-v-pandey-172253371/) · open an
-issue on any repo · **pandeyvishwas51@gmail.com**. I read everything.
+issue on any repo · **pandeyvishwas51@gmail.com**
