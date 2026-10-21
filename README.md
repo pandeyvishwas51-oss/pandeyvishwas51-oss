@@ -10,6 +10,7 @@
   <a href="https://github.com/pandeyvishwas51-oss/wokitoki">WokiToki</a> ·
   <a href="https://www.linkedin.com/in/vishwas-v-pandey-172253371/">LinkedIn</a> ·
   <a href="https://x.com/pandey_xd">X</a> ·
+  <a href="https://www.instagram.com/neuralvishwas/">Instagram</a> ·
   <a href="https://dev.to/pandeyvishwas51oss">dev.to</a>
 </p>
 
@@ -57,6 +58,7 @@ developer tools as free, self-hosted software.
 
 - [I built an open-source team chat that writes your daily standup](https://dev.to/pandeyvishwas51oss/i-built-an-open-source-team-chat-that-writes-your-daily-standup-and-lets-you-bring-your-own-claude-56p5) (dev.to)
 - Build notes and launches on [X](https://x.com/pandey_xd) and [LinkedIn](https://www.linkedin.com/in/vishwas-v-pandey-172253371/)
+- Agent hacks, reverse engineering and vibe coding, in English and Hindi, on [Instagram](https://www.instagram.com/neuralvishwas/)
 
 ## Tools I reach for
 
