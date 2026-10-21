@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="276" viewBox="0 0 640 276" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="Plugport: Let AI agents act in GitHub, Slack, Notion and Gmail as each user.">
+<defs><linearGradient id="a" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3ee6a8"/><stop offset="1" stop-color="#6c86ff"/></linearGradient>
+<clipPath id="c"><rect x=".5" y=".5" width="639" height="275" rx="18"/></clipPath></defs>
+<rect x=".5" y=".5" width="639" height="275" rx="18" fill="#111833" stroke="#232c52"/>
+<rect x="0" y="0" width="640" height="6" fill="url(#a)" clip-path="url(#c)"/>
+<rect x="28" y="30" width="44" height="44" rx="12" fill="url(#a)"/>
+<text x="50" y="60" font-size="22" font-weight="800" fill="#ffffff" text-anchor="middle">P</text>
+<text x="88" y="61" font-size="28" font-weight="800" letter-spacing="-.5" fill="#eef1ff">Plugport</text>
+<text x="28" y="108" font-size="17" font-weight="600" fill="#9aa3c7">Let AI agents act in GitHub, Slack, Notion and Gmail as each user.</text>
+<circle cx="40" cy="150" r="3.5" fill="#3ee6a8"/><text x="54" y="155" font-size="16" fill="#eef1ff">OAuth handled, tokens encrypted on your own server</text><circle cx="40" cy="180" r="3.5" fill="#3ee6a8"/><text x="54" y="185" font-size="16" fill="#eef1ff">A person approves every write, never the agent</text><circle cx="40" cy="210" r="3.5" fill="#3ee6a8"/><text x="54" y="215" font-size="16" fill="#eef1ff">MCP + REST, 19 apps, one Go binary</text>
+<text x="28" y="252" font-size="14" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#9aa3c7">Go · SQLite · v0.2</text>
+<text x="612" y="252" font-size="14" font-weight="700" fill="#3ee6a8" text-anchor="end">Open repository</text>
+</svg>
