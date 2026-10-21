@@ -23,8 +23,8 @@ PROJECTS = [
         "slug": "plugport", "name": "Plugport", "colors": ("#3ee6a8", "#6c86ff"),
         "tagline": "Let AI agents act in GitHub, Slack, Notion and Gmail as each user.",
         "facts": ["OAuth handled, tokens encrypted on your own server", "A person approves every write, never the agent",
-                  "MCP + REST, 19 apps, one Go binary"],
-        "meta": "Go · SQLite · v0.2",
+                  "19 apps, or import any OpenAPI spec"],
+        "meta": "Go · SQLite · v0.3",
     },
     {
         "slug": "uncutpay", "name": "UncutPay", "colors": ("#2f74f5", "#0a1f44"),
