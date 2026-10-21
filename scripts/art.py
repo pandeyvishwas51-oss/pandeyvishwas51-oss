@@ -36,9 +36,9 @@ PROJECTS = [
     {
         "slug": "forma-chat", "name": "Forma Chat", "colors": ("#5b74ff", "#a05bff"),
         "tagline": "Self-hosted team chat with standups that write themselves.",
-        "facts": ["Channels, threads, permission-filtered search, tasks", "Daily standups from real work, reviewed privately",
+        "facts": ["Channels, threads, files, search and tasks", "Daily standups from real work, reviewed privately",
                   "AI agents with your own Claude key, or MCP"],
-        "meta": "Go · React · v0.4",
+        "meta": "Go · React · v0.5",
     },
     {
         "slug": "wokitoki", "name": "WokiToki", "colors": ("#ff8a3d", "#ff5d8f"),
