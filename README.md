@@ -13,7 +13,8 @@
   <a href="https://x.com/pandey_xd">X</a> ·
   <a href="https://www.instagram.com/neuralvishwas/">Instagram</a> ·
   <a href="https://www.youtube.com/@neuralvishwas">YouTube</a> ·
-  <a href="https://dev.to/pandeyvishwas51oss">dev.to</a>
+  <a href="https://dev.to/pandeyvishwas51oss">dev.to</a> ·
+  <a href="https://github.com/sponsors/pandeyvishwas51-oss">Sponsor</a>
 </p>
 
 I build the plumbing that lets AI agents do real work: connect to the apps people already use, move
@@ -33,6 +34,15 @@ developer tools as free, self-hosted software.
 <td width="50%"><a href="https://github.com/pandeyvishwas51-oss/wokitoki"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/wokitoki-dark.svg"><img alt="WokiToki: walkie-talkies for AI coding agents, end-to-end encrypted, peer to peer. TypeScript." src="assets/wokitoki-light.svg" width="100%"></picture></a></td>
 </tr>
 </table>
+
+Small security tools, each one Python file with no dependencies:
+
+- [pthscan](https://github.com/pandeyvishwas51-oss/pthscan): find code that runs automatically when Python
+  starts (malicious `.pth` files, `sitecustomize`) in every Python environment on your machine.
+- [smallkey](https://github.com/pandeyvishwas51-oss/smallkey): check an EC certificate or public key for a
+  tiny private key, the bug behind the eMudhra CA incident.
+- [keyroll](https://github.com/pandeyvishwas51-oss/keyroll): turn your environment variables into a masked,
+  offline key-rotation checklist (built for the Railway incident).
 
 ## How I build
 
@@ -60,11 +70,11 @@ developer tools as free, self-hosted software.
 
 - [I built an open-source team chat that writes your daily standup](https://dev.to/pandeyvishwas51oss/i-built-an-open-source-team-chat-that-writes-your-daily-standup-and-lets-you-bring-your-own-claude-56p5) (dev.to)
 - Build notes and launches on [X](https://x.com/pandey_xd) and [LinkedIn](https://www.linkedin.com/in/vishwas-v-pandey-172253371/)
-- Agent hacks, reverse engineering and vibe coding, in English and Hindi, on [Instagram](https://www.instagram.com/neuralvishwas/)
+- Agent hacks, reverse engineering and vibe coding on [Instagram](https://www.instagram.com/neuralvishwas/)
 
 ## Tools I reach for
 
 Go, TypeScript, Python and Node.js · React and Next.js · PostgreSQL, SQLite, Redis and BigQuery ·
 Docker and Google Cloud · Playwright · MCP and the Anthropic SDK
 
-<sub>If one of these saves you time, a star helps other people find it. Issues and pull requests are welcome.</sub>
+<sub>If one of these saves you time, a star helps other people find it, and [GitHub Sponsors](https://github.com/sponsors/pandeyvishwas51-oss) keeps them maintained. Issues and pull requests are welcome.</sub>
