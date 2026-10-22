@@ -4,6 +4,7 @@
 </picture>
 
 <p align="center">
+  <a href="https://pandeyvishwas51-oss.github.io/"><b>Website</b></a> ·
   <a href="https://pandeyvishwas51-oss.github.io/plugport/">Plugport</a> ·
   <a href="https://pandeyvishwas51-oss.github.io/uncutpay/">UncutPay</a> ·
   <a href="https://pandeyvishwas51-oss.github.io/forma-chat/">Forma Chat</a> ·
@@ -11,6 +12,7 @@
   <a href="https://www.linkedin.com/in/vishwas-v-pandey-172253371/">LinkedIn</a> ·
   <a href="https://x.com/pandey_xd">X</a> ·
   <a href="https://www.instagram.com/neuralvishwas/">Instagram</a> ·
+  <a href="https://www.youtube.com/@neuralvishwas">YouTube</a> ·
   <a href="https://dev.to/pandeyvishwas51oss">dev.to</a>
 </p>
 
