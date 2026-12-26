@@ -11,7 +11,8 @@
   <a href="https://github.com/pandeyvishwas51-oss/wokitoki">WokiToki</a> ·
   <a href="https://www.linkedin.com/in/vishwas-v-pandey-172253371/">LinkedIn</a> ·
   <a href="https://x.com/pandey_xd">X</a> ·
-  <a href="https://www.instagram.com/neuralvishwas/">Instagram</a> ·
+  <a href="https://www.instagram.com/vishwas.creates/">@vishwas.creates</a> ·
+  <a href="https://www.instagram.com/neuralvishwas/">@neuralvishwas</a> ·
   <a href="https://www.youtube.com/@neuralvishwas">YouTube</a> ·
   <a href="https://dev.to/pandeyvishwas51oss">dev.to</a> ·
   <a href="https://github.com/sponsors/pandeyvishwas51-oss">Sponsor</a>
